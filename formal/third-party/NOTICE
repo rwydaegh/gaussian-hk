@@ -1,0 +1,29 @@
+agentic-information-theory
+Copyright 2026 the agentic-information-theory contributors
+
+This product includes software developed by the authors of
+general-courtade-kumar-lean (https://github.com/dpwoodru/general-courtade-kumar-lean),
+licensed under the Apache License, Version 2.0:
+  lean/InfoTheory/External/GeneralCKStatement.lean (unmodified copy of GeneralCK/Statement.lean)
+
+This product builds on Mathlib (https://github.com/leanprover-community/mathlib4)
+and Lean 4 (https://github.com/leanprover/lean4), both licensed under the Apache License, Version 2.0.
+
+Files contributed by Leonard MacEachern are licensed under the MIT License (Lean source)
+and CC-BY-4.0 (documentation); see licenses/leonard-maceachern/.
+
+See LICENSING.md for which license applies to which part of this repository.
+
+lean/InfoTheory/Solutions/RelayChannelSupport/ is adapted from lefttosolve2/open-math-agents
+(https://github.com/lefttosolve2/open-math-agents, Apache License 2.0): the disproof of PR #40259
+(GitHub user YOHSUKE-TAKAHASHI, written with OpenAI Codex) and the statement of PR #31992
+(GitHub user eltociear). Changes are listed in each file's header.
+
+lean/InfoTheory/Solutions/EntropyRegionSupport/ is adapted from lefttosolve2/open-math-agents
+(Apache License 2.0): the disproof of PR #34235 (GitHub user YOHSUKE-TAKAHASHI, written with
+OpenAI Codex) and the statement of PR #25155 (GitHub user nnkostov). Changes are marked in the files.
+
+lean/InfoTheory/Solutions/TraceReconstructionWorstCaseSupport/Upstream.lean adapts
+the formal trace-reconstruction lower bound from OpenAI's openai/math repository
+(https://github.com/openai/math), revision fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb,
+under the Apache License, Version 2.0. The header records the porting changes.
