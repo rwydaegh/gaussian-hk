@@ -1,10 +1,10 @@
-# Gaussian Han–Kobayashi coding can be suboptimal on the two-sided Gaussian interference channel
+# A counterexample to the conjectured optimality of Gaussian Han–Kobayashi coding
 
-[Paper (PDF)](paper.pdf)
+Robin Wydaeghe
 
-[Zenodo preprint](https://doi.org/10.5281/zenodo.25236298) and [timestamp for version 1](https://robinwydaeghe.com/gaussian-hk/)
+[Paper (PDF)](paper.pdf) | [Zenodo](https://doi.org/10.5281/zenodo.25236297) | [Version 1 and signed timestamp](https://robinwydaeghe.com/gaussian-hk/)
 
-We give a channel where an achievable sum rate exceeds every Gaussian Han–Kobayashi sum rate by at least 4.921 × 10⁻¹⁵ nats per channel use, even with coded time sharing and power control.
+Gaussian Han–Kobayashi coding does not always achieve sum capacity on the two-sided Gaussian interference channel. We allow coded time sharing and power control.
 
 ## Check the proof
 

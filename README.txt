@@ -1,11 +1,11 @@
-Gaussian Han–Kobayashi coding can be suboptimal on the two-sided Gaussian interference channel
-Robin Wydaeghe, OpenAI Codex 6.3 Astra
-Version 1
+A counterexample to the conjectured optimality of Gaussian Han–Kobayashi coding
+Robin Wydaeghe
+Version 2
 
 Open paper.pdf for the four-page proof. The file formal/Witness.lean states
 the exact rate pair and gap in bits. The paper uses nats per channel use.
 
-After extracting the ZIP, run these commands from the folder with this file.
+Run these commands from the folder containing paper.pdf.
 Use a terminal on Linux, macOS or Windows with WSL. Install Git and Elan
 (https://github.com/leanprover/elan) first. Elan installs Lean 4.36.0.
 Lake downloads the dependencies pinned in formal/lake-manifest.json.
