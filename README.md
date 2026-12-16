@@ -2,7 +2,7 @@
 
 Robin Wydaeghe
 
-[Paper (PDF)](paper.pdf) | [Zenodo](https://doi.org/10.5281/zenodo.25236297) | [Version 1 and signed timestamp](https://robinwydaeghe.com/gaussian-hk/)
+[arXiv:2612.24778](https://arxiv.org/abs/2612.24778) | [Paper (PDF)](paper.pdf) | [Zenodo](https://doi.org/10.5281/zenodo.25236297) | [Version 1 and signed timestamp](https://robinwydaeghe.com/gaussian-hk/)
 
 Gaussian Han–Kobayashi coding does not always achieve sum capacity on the two-sided Gaussian interference channel. We allow coded time sharing and power control.
 
